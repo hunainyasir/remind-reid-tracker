@@ -1,6 +1,4 @@
 name = "remind-reid-tracker"
 compatibility_date = "2024-01-01"
 
-[site]
-bucket = "."
-include = ["index.html", "REMIND_METHOD.md", "README.md", "LICENSE"]
+pages_build_output_dir = "."
