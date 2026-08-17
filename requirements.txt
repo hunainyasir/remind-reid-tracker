@@ -1,0 +1,12 @@
+torch
+torchvision
+transformers
+scikit-learn
+scipy
+numpy
+opencv-python
+tqdm
+psutil
+ultralytics
+flask
+gunicorn

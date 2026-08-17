@@ -19,3 +19,10 @@ d4sm
 # JetBrain IDE
 .idea/
 .junie/
+
+# Deployment
+outputs/
+*.log
+.env
+.env.local
+node_modules/
